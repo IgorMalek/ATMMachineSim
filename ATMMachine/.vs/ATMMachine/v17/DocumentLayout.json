@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\myprojects\\ATMMachine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\BankDatabase.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:BankDatabase.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\BankDatabase.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:BankDatabase.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\ATM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:ATM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\Account.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:Account.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\Account.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:Account.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\Transaction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:Transaction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\Transaction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:Transaction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|C:\\myprojects\\ATMMachine\\ATM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FDF632B-9FA0-770A-4309-791EA12C916B}|ATMMachine.vcxproj|solutionrelative:ATM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 531,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cpp",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\Transaction.cpp",
+              "RelativeDocumentMoniker": "Transaction.cpp",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\Transaction.cpp",
+              "RelativeToolTip": "Transaction.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-07T08:17:53.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Transaction.h",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\Transaction.h",
+              "RelativeDocumentMoniker": "Transaction.h",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\Transaction.h",
+              "RelativeToolTip": "Transaction.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-07T08:08:29.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ATM.cpp",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\ATM.cpp",
+              "RelativeDocumentMoniker": "ATM.cpp",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\ATM.cpp",
+              "RelativeToolTip": "ATM.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T06:34:16.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ATM.h",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\ATM.h",
+              "RelativeDocumentMoniker": "ATM.h",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\ATM.h",
+              "RelativeToolTip": "ATM.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-15T06:32:29.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankDatabase.h",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\BankDatabase.h",
+              "RelativeDocumentMoniker": "BankDatabase.h",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\BankDatabase.h",
+              "RelativeToolTip": "BankDatabase.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-15T06:32:19.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankDatabase.cpp",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\BankDatabase.cpp",
+              "RelativeDocumentMoniker": "BankDatabase.cpp",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\BankDatabase.cpp",
+              "RelativeToolTip": "BankDatabase.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T06:33:27.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.h",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\Account.h",
+              "RelativeDocumentMoniker": "Account.h",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\Account.h",
+              "RelativeToolTip": "Account.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-15T06:32:06.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.cpp",
+              "DocumentMoniker": "C:\\myprojects\\ATMMachine\\Account.cpp",
+              "RelativeDocumentMoniker": "Account.cpp",
+              "ToolTip": "C:\\myprojects\\ATMMachine\\Account.cpp",
+              "RelativeToolTip": "Account.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T06:33:01.645Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

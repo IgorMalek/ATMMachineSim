@@ -1,0 +1,1 @@
+C:\myprojects\ATMMachine\ATMMachine\x64\Debug\ATMMachine.vcxproj.AssemblyReference.cache

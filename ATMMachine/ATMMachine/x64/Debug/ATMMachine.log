@@ -1,0 +1,8 @@
+﻿  Account.cpp
+  ATM.cpp
+  BankDatabase.cpp
+  Transaction.cpp
+C:\myprojects\ATMMachine\Transaction.cpp(10,10): warning C4996: 'ctime': This function or variable may be unsafe. Consider using ctime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  Generating Code...
+  Account.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  ATMMachine.vcxproj -> C:\myprojects\ATMMachine\x64\Debug\ATMMachine.exe
