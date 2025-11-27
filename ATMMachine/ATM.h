@@ -11,7 +11,6 @@ public:
 
 private:
   int choice = 0;
-  void CheckCredentials(int accountNumber, int pin);
   void PrintMenuChoices();
 };
 

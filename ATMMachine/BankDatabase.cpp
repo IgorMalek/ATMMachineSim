@@ -18,7 +18,6 @@ std::shared_ptr<Account> BankDatabase::AuthenticateUser(int accNum, int pin)
   {
     if (account->GetAccountNumber() == accNum && account->ValidatePIN(pin))
     {
-      // Teraz po prostu zwracamy kopi? shared_ptr.
       return account;
     }
   }

@@ -114,12 +114,16 @@
     <ClInclude Include="Account.h" />
     <ClInclude Include="ATM.h" />
     <ClInclude Include="BankDatabase.h" />
+    <ClInclude Include="CheckingAccount.h" />
+    <ClInclude Include="SavingAccount.h" />
     <ClInclude Include="Transaction.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Account.cpp" />
     <ClCompile Include="ATM.cpp" />
     <ClCompile Include="BankDatabase.cpp" />
+    <ClCompile Include="CheckingAccount.cpp" />
+    <ClCompile Include="SavingAccount.cpp" />
     <ClCompile Include="Transaction.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

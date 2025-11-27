@@ -9,13 +9,15 @@
 class Account : public std::enable_shared_from_this<Account> {
 public:
   Account(int acc, int p, double bal); // Constructor
+  virtual ~Account() = default;
   int GetAccountNumber() const;
   bool ValidatePIN(int inputPIN) const;
   double GetBalance() const;
   void Deposit(double amount);
-  bool Withdraw(double amount);
+  virtual bool Withdraw(double amount);
+  virtual std::string GetAccountType() const = 0;
 
-private:
+protected:
   int accountNumber;
   int pin;
   double balance;
