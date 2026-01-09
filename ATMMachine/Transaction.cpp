@@ -1,7 +1,7 @@
 ﻿#include "Transaction.h"
-#include "Account.h"     // potrzebne, by użyć Account::GetBalance()
-#include <iostream>
-#include <ctime>
+#include "Account.h"
+#include "iostream"
+#include "ctime"
 
 Transaction::Transaction(std::shared_ptr<Account> acc, TransactionType t, double amt)
   : account(acc), type(t), amount(amt)
@@ -12,23 +12,28 @@ Transaction::Transaction(std::shared_ptr<Account> acc, TransactionType t, double
     date.pop_back();
 }
 
-std::string Transaction::GetTypeAsString() const {
-  switch (type) {
+std::string Transaction::GetTypeAsString() const 
+{
+  switch (type) 
+  {
   case TransactionType::Deposit: return "Deposit";
   case TransactionType::Withdraw: return "Withdraw";
   default: return "Unknown";
   }
 }
 
-void Transaction::Print() const {
-  if (auto acc = account.lock()) {
+void Transaction::Print() const 
+{
+  if (auto acc = account.lock()) 
+  {
     std::cout << "[" << date << "] "
       << GetTypeAsString()
       << " $" << amount
       << " | Balance: $" << acc->GetBalance()
       << "\n";
   }
-  else {
+  else 
+  {
     std::cout << "[" << date << "] "
       << GetTypeAsString()
       << " $" << amount

@@ -2,13 +2,14 @@
 #define ACCOUNT_H
 
 #include "string"
-#include <vector>
+#include "vector"
 #include "Transaction.h"
 
 
-class Account : public std::enable_shared_from_this<Account> {
+class Account : public std::enable_shared_from_this<Account> 
+{
 public:
-  Account(int acc, int p, double bal); // Constructor
+  Account(int acc, int p, double bal);
   virtual ~Account() = default;
   int GetAccountNumber() const;
   bool ValidatePIN(int inputPIN) const;

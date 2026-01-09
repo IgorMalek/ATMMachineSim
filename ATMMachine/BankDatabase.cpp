@@ -1,11 +1,11 @@
-// BankDatabase.cpp (poprawione)
 #include "BankDatabase.h"
 #include "CheckingAccount.h"
 #include "SavingAccount.h"
 #include "iostream"
 #include "memory"
 
-BankDatabase::BankDatabase() {
+BankDatabase::BankDatabase() 
+{
   // Create some test accounts
   accounts.push_back(std::make_shared<CheckingAccount>(12345, 1111, 500.0));
   accounts.push_back(std::make_shared<SavingAccount>(67890, 2222, 1000.0));

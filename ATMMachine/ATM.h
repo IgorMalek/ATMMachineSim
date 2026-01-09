@@ -2,7 +2,7 @@
 #define ATM_H
 
 #include "iostream"
-#include "BankDatabase.h" // Include the BankDatabase class definition
+#include "BankDatabase.h"
 
 class ATM {
 public:

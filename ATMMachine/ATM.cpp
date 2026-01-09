@@ -4,14 +4,15 @@
 //try lambda 
 //splitting into smaller functions
 
-int main() {
+int main() 
+{
   ATM atm;
   atm.RunATM(); 
   return 0;
 }
 
-// ATM.cpp (Poprawiona RunATM)
-void ATM::RunATM() {
+void ATM::RunATM()
+{
   std::cout << "Welcome to the ATM!\n";
 
   int accountNumber, pin;
@@ -20,21 +21,20 @@ void ATM::RunATM() {
   std::cout << "Enter PIN: ";
   std::cin >> pin;
 
-  // Tylko jedno uwierzytelnienie
+  
   auto userAccount = database.AuthenticateUser(accountNumber, pin);
 
-  if (!userAccount) {
+  if (!userAccount) 
+  {
     std::cout << "Invalid credentials. Exiting ATM.\n";
-    return; // Zako?cz, je?li uwierzytelnienie nie powiod?o si?
+    return;
   }
 
-  // Wczytaj pierwszy wybór *po* wy?wietleniu menu
   while (choice != 4)
   {
-    PrintMenuChoices(); // Wy?wietl menu w p?tli
+    PrintMenuChoices();
     std::cin >> choice;
 
-    // U?yj if/else lub switch, aby przetwarza? wybór
     switch (choice)
     {
     case 1:

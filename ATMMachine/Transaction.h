@@ -1,12 +1,13 @@
 #pragma once
-#include <string>
-#include <memory>
+#include "string"
+#include "memory"
 
-class Account; // forward declaration
+class Account; 
 
 enum class TransactionType { Deposit, Withdraw };
 
-class Transaction {
+class Transaction 
+{
 private:
   std::weak_ptr<Account> account;
   TransactionType type;
